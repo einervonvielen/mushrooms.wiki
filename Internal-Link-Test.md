@@ -1,6 +1,6 @@
 Content
 
-[jump](##Jamey)
+[jump](#Jamey)
 
 #My
 
@@ -51,6 +51,8 @@ lkdfjöldkjf
 ölkdsfjd f
 
 ##Jamey
+
+[[Jamey|Jamey]]
 
 lkdfjöldkjf
 öjfdjf
