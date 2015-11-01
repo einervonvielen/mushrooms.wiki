@@ -1,6 +1,6 @@
 Content
 
-[jump](Jamey)
+[jump](#Jamey)
 
 #My
 
