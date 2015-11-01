@@ -52,7 +52,7 @@ lkdfjöldkjf
 
 #Jamey
 
-[[Jamey|Jamey]]
+[[Jamey|#Jamey]]
 
 lkdfjöldkjf
 öjfdjf
