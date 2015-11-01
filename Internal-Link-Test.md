@@ -1,6 +1,6 @@
 Content
 
-[internerlink](#Ohmy)
+[internerlink](#ohmy)
 
 [jump](#Jamey)
 
